@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Minimalist Portfolio — Next.js + TypeScript
+
+A modern, minimalist developer portfolio featuring subtle feminine warm-rose accents, fluid micro-interactions, type-safe form validation, and automated testing.
+
+## Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org) (App Router) + **TypeScript**
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev)
+- **Forms & Validation:** [React Hook Form](https://react-hook-form.com) + [Zod](https://zod.dev)
+- **Testing:** [Jest](https://jestjs.io) + [React Testing Library](https://testing-library.com)
+- **Deployment:** Ready for [Vercel](https://vercel.com)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Start local development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Run unit & component test suite
+npm test
+
+# Create optimized production build
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser to preview the portfolio.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Customizing Your Content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All personal details, projects, experience entries, and skills are centralized in one typed file:
 
-## Learn More
+- `src/data/portfolio.ts` — Update `siteConfig`, `projects`, `experiences`, and `skillGroups`.
+- `src/app/globals.css` — Fine-tune the warm alabaster and dusty-rose CSS variables (`--accent`, `--surface-blush`, `--background`).
+- `src/app/api/contact/route.ts` — Connect an email provider (e.g., Resend or Formspree) when ready for live inbox delivery.
 
-To learn more about Next.js, take a look at the following resources:
+## Deploying to Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push this `portfolio` folder to a GitHub, GitLab, or Bitbucket repository:
+   ```bash
+   git add .
+   git commit -m "feat: initial minimalist portfolio"
+   git branch -M main
+   git remote add origin <YOUR_REPO_URL>
+   git push -u origin main
+   ```
+2. Go to [vercel.com/new](https://vercel.com/new) and import your repository.
+3. Vercel automatically detects **Next.js** (`npm run build`). Click **Deploy** — zero extra configuration required.
