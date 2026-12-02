@@ -60,7 +60,7 @@ export const siteConfig = {
   experienceBadge: "5+ Years of Front-End Experience",
   tagline:
     "Front-End Developer with 5+ years of experience building responsive and maintainable web applications.",
-  bio: "Proficient in React, Vue.js, REST API integration, and unit testing with Jest — focused on reusable components, clean implementation, and mentoring teams to deliver reliable web software.",
+  bio: "I build modern web applications focused on clarity, accessibility, and subtle interaction design. Combining TypeScript precision with thoughtful, human-centered usability.",
   location: "Cimahi, West Java, Indonesia",
   phone: "+62 895-6404-31384",
   email: "rantieka67@gmail.com",

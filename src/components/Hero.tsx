@@ -70,9 +70,7 @@ export function Hero() {
               <strong className="font-medium text-foreground">
                 {siteConfig.fullName}
               </strong>{" "}
-              — a {siteConfig.role} with{" "}
-              <span className="font-medium text-foreground">5+ years of experience</span>{" "}
-              across client-facing and internal projects. {siteConfig.bio}
+              — a {siteConfig.role}. {siteConfig.bio}
             </motion.p>
 
             <motion.div
