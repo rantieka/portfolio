@@ -29,6 +29,7 @@ export function ContactForm() {
       email: "",
       subject: "",
       message: "",
+      website: "",
     },
     mode: "onTouched",
   });
@@ -157,6 +158,19 @@ export function ContactForm() {
                     aria-label="Contact form"
                     className="space-y-5"
                   >
+                    {/* Honeypot field to trap automated spam bots */}
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute -left-[9999px] h-0 w-0 overflow-hidden opacity-0"
+                    >
+                      <input
+                        type="text"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        {...register("website")}
+                      />
+                    </div>
+
                     <div className="grid gap-5 sm:grid-cols-2">
                       {/* Name Field */}
                       <div>
