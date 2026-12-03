@@ -172,7 +172,7 @@ export const projects: ProjectItem[] = [
     impact:
       "Built on Next.js App Router & TypeScript with Zod validation and full Jest + React Testing Library test coverage.",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Zod", "Jest"],
-    repoUrl: "https://github.com/rantieka",
+    repoUrl: "https://github.com/rantieka/portfolio",
     year: "2026",
   },
 ];

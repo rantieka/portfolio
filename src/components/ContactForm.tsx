@@ -4,12 +4,11 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { motion, AnimatePresence } from "framer-motion";
-import { AlertCircle, CheckCircle2, Loader2, Mail, Send } from "lucide-react";
+import { AlertCircle, CheckCircle2, Loader2, Send } from "lucide-react";
 import {
   contactSchema,
   type ContactFormValues,
 } from "@/lib/validations/contact";
-import { siteConfig } from "@/data/portfolio";
 
 export function ContactForm() {
   const [submitState, setSubmitState] = useState<{
@@ -95,25 +94,8 @@ export function ContactForm() {
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-muted sm:text-base">
               Looking for an experienced Front-End Developer for your product or team?
-              Feel free to reach out directly or send a message through the form.
+              Feel free to send a message through the form.
             </p>
-
-            <div className="mt-8 rounded-3xl border border-border-subtle bg-surface p-6">
-              <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-surface-blush text-accent">
-                  <Mail className="h-4 w-4" />
-                </div>
-                <div>
-                  <p className="text-xs text-subtle">Direct Email</p>
-                  <a
-                    href={`mailto:${siteConfig.email}`}
-                    className="text-sm font-medium text-foreground transition-colors hover:text-accent"
-                  >
-                    {siteConfig.email}
-                  </a>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* Validated Form Card */}
@@ -187,11 +169,10 @@ export function ContactForm() {
                           aria-invalid={Boolean(errors.name)}
                           aria-describedby={errors.name ? "name-error" : undefined}
                           {...register("name")}
-                          className={`mt-2 w-full rounded-2xl border bg-background px-4 py-3 text-sm text-foreground placeholder:text-subtle/75 transition-colors focus:outline-hidden ${
-                            errors.name
+                          className={`mt-2 w-full rounded-2xl border bg-background px-4 py-3 text-sm text-foreground placeholder:text-subtle/75 transition-colors focus:outline-hidden ${errors.name
                               ? "border-accent focus:border-accent"
                               : "border-border-subtle focus:border-accent"
-                          }`}
+                            }`}
                         />
                         {errors.name && (
                           <p
@@ -220,11 +201,10 @@ export function ContactForm() {
                           aria-invalid={Boolean(errors.email)}
                           aria-describedby={errors.email ? "email-error" : undefined}
                           {...register("email")}
-                          className={`mt-2 w-full rounded-2xl border bg-background px-4 py-3 text-sm text-foreground placeholder:text-subtle/75 transition-colors focus:outline-hidden ${
-                            errors.email
+                          className={`mt-2 w-full rounded-2xl border bg-background px-4 py-3 text-sm text-foreground placeholder:text-subtle/75 transition-colors focus:outline-hidden ${errors.email
                               ? "border-accent focus:border-accent"
                               : "border-border-subtle focus:border-accent"
-                          }`}
+                            }`}
                         />
                         {errors.email && (
                           <p
@@ -254,11 +234,10 @@ export function ContactForm() {
                         aria-invalid={Boolean(errors.subject)}
                         aria-describedby={errors.subject ? "subject-error" : undefined}
                         {...register("subject")}
-                        className={`mt-2 w-full rounded-2xl border bg-background px-4 py-3 text-sm text-foreground placeholder:text-subtle/75 transition-colors focus:outline-hidden ${
-                          errors.subject
+                        className={`mt-2 w-full rounded-2xl border bg-background px-4 py-3 text-sm text-foreground placeholder:text-subtle/75 transition-colors focus:outline-hidden ${errors.subject
                             ? "border-accent focus:border-accent"
                             : "border-border-subtle focus:border-accent"
-                        }`}
+                          }`}
                       />
                       {errors.subject && (
                         <p
@@ -287,11 +266,10 @@ export function ContactForm() {
                         aria-invalid={Boolean(errors.message)}
                         aria-describedby={errors.message ? "message-error" : undefined}
                         {...register("message")}
-                        className={`mt-2 w-full resize-y rounded-2xl border bg-background px-4 py-3 text-sm text-foreground placeholder:text-subtle/75 transition-colors focus:outline-hidden ${
-                          errors.message
+                        className={`mt-2 w-full resize-y rounded-2xl border bg-background px-4 py-3 text-sm text-foreground placeholder:text-subtle/75 transition-colors focus:outline-hidden ${errors.message
                             ? "border-accent focus:border-accent"
                             : "border-border-subtle focus:border-accent"
-                        }`}
+                          }`}
                       />
                       {errors.message && (
                         <p
