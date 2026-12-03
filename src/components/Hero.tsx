@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Mail, MapPin, Sparkles } from "lucide-react";
+import { ArrowRight, Download, Mail, MapPin, Sparkles } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/BrandIcons";
 import { siteConfig } from "@/data/portfolio";
 
@@ -15,6 +15,8 @@ const fadeUp = {
 };
 
 export function Hero() {
+  const isExternalResume = siteConfig.resumeUrl.startsWith("http");
+
   return (
     <section className="relative overflow-hidden pt-16 pb-24 sm:pt-24 sm:pb-32">
       {/* Subtle feminine ambient aura */}
@@ -89,10 +91,14 @@ export function Hero() {
               </a>
 
               <a
-                href="#contact"
-                className="inline-flex items-center gap-2 rounded-full border border-border-strong bg-surface px-6 py-3 text-sm font-medium text-foreground transition-colors duration-200 hover:border-accent hover:bg-surface-soft hover:text-accent"
+                href={siteConfig.resumeUrl}
+                {...(isExternalResume
+                  ? { target: "_blank", rel: "noreferrer" }
+                  : { download: "Ranti-Eka-Zuliantika-CV.pdf" })}
+                className="group inline-flex items-center gap-2 rounded-full border border-border-strong bg-surface px-6 py-3 text-sm font-medium text-foreground shadow-2xs transition-all duration-200 hover:border-accent hover:bg-surface-soft hover:text-accent"
               >
-                <span>Get in Touch</span>
+                <Download className="h-4 w-4 text-accent transition-transform duration-200 group-hover:translate-y-0.5" />
+                <span>Download CV</span>
               </a>
             </motion.div>
 

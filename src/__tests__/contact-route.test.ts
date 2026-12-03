@@ -16,7 +16,11 @@ describe("POST /api/contact", () => {
   };
 
   beforeEach(() => {
-    process.env = { ...originalEnv, RESEND_API_KEY: "re_test_123" };
+    process.env = {
+      ...originalEnv,
+      RESEND_API_KEY: "re_test_123",
+      CONTACT_TO_EMAIL: "recipient@example.com",
+    };
     global.fetch = jest.fn().mockResolvedValue({
       ok: true,
       json: async () => ({ id: "email_123" }),
@@ -54,7 +58,7 @@ describe("POST /api/contact", () => {
     const [, fetchInit] = (global.fetch as jest.Mock).mock.calls[0];
     const sentBody = JSON.parse(fetchInit.body as string);
     expect(sentBody.reply_to).toBe("sarah@studio.dev");
-    expect(sentBody.to).toEqual(["rantieka67@gmail.com"]);
+    expect(sentBody.to).toEqual(["recipient@example.com"]);
   });
 
   it("silently drops spam when the honeypot field is filled", async () => {

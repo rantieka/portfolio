@@ -64,6 +64,7 @@ export const siteConfig = {
   location: "Cimahi, West Java, Indonesia",
   phone: "+62 895-6404-31384",
   email: "rantieka67@gmail.com",
+  resumeUrl: "https://drive.google.com/file/d/1GR6aYu0cAlem5h_Be6_8jyz3ohUCC5Km/view?usp=sharing",
   availability: "Available for select projects & full-time roles",
   socials: {
     github: "https://github.com/rantieka",

@@ -18,6 +18,9 @@ describe("HomePage", () => {
       screen.getAllByText(/Junior Web Programmer/i).length
     ).toBeGreaterThanOrEqual(1);
     expect(
+      screen.getByRole("link", { name: /download cv/i })
+    ).toHaveAttribute("href", siteConfig.resumeUrl);
+    expect(
       screen.getByRole("form", { name: /contact form/i })
     ).toBeInTheDocument();
   });
