@@ -3,6 +3,12 @@ export interface NavItem {
   href: string;
 }
 
+export interface ProjectScreenshot {
+  src: string;
+  alt: string;
+  caption?: string;
+}
+
 export interface ProjectItem {
   id: string;
   title: string;
@@ -13,6 +19,7 @@ export interface ProjectItem {
   tags: string[];
   liveUrl?: string;
   repoUrl?: string;
+  screenshots?: ProjectScreenshot[];
   contextLabel?: string;
   year: string;
 }
@@ -135,6 +142,44 @@ export const projects: ProjectItem[] = [
       "Implemented the C4.5 data mining algorithm for candidate evaluation alongside Groq & Gemini LLM APIs for automated question generation and assessment summaries.",
     tags: ["Laravel", "Filament PHP", "Groq API", "Gemini API", "C4.5 Algorithm"],
     repoUrl: "https://github.com/rantieka/abilityExaminer",
+    screenshots: [
+      {
+        src: "/projects/ability-examiner/hero-ae.png",
+        alt: "Ability Examiner landing hero and AI evaluation card",
+        caption:
+          "Landing overview showcasing automated CV suitability scoring (Groq Llama 3.3) paired with C4.5 classification.",
+      },
+      {
+        src: "/projects/ability-examiner/feature-ae.png",
+        alt: "Three integrated selection modules overview",
+        caption:
+          "Three core modules working together: AI CV Screening, Online Competency Test, and C4.5 Decision Tree.",
+      },
+      {
+        src: "/projects/ability-examiner/dm-ae.png",
+        alt: "C4.5 Decision Tree rule structure diagram",
+        caption:
+          "Dynamic C4.5 decision tree thresholds combining AI CV Score and Online Exam Score for objective selection.",
+      },
+      {
+        src: "/projects/ability-examiner/test-ae.png",
+        alt: "Online competency test interface with live timer",
+        caption:
+          "Real-time Online Competency Test (CBT) interface with countdown timer and AI-generated technical questions.",
+      },
+      {
+        src: "/projects/ability-examiner/score-ae.png",
+        alt: "Detailed exam score and weighted skill breakdown",
+        caption:
+          "Detailed exam evaluation breaking down Knowledge vs. Technical sections and weighted skill categories.",
+      },
+      {
+        src: "/projects/ability-examiner/result-ae.png",
+        alt: "C4.5 model decision recommendation and AI candidate analysis",
+        caption:
+          "Final C4.5 decision recommendation complete with AI-generated candidate strengths and potential concerns.",
+      },
+    ],
     year: "2025",
   },
   {
