@@ -1,5 +1,3 @@
-# Ranti Eka Zuliantika — Portfolio
-
 Personal Front-End Developer portfolio showcasing professional experience, selected projects, technical skills, and credentials.
 
 ## Tech Stack

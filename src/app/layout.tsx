@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/data/portfolio";
+import { getSiteUrl } from "@/lib/site-url";
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
@@ -18,6 +19,7 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(getSiteUrl()),
   title: `${siteConfig.fullName} — ${siteConfig.role}`,
   description: siteConfig.bio,
   openGraph: {
